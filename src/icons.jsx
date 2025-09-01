@@ -1,0 +1,6 @@
+import React from 'react'
+export const BellOn = (p)=>(<svg viewBox="0 0 24 24" {...p}><path d="M12 22a2 2 0 0 0 2-2h-4a2 2 0 0 0 2 2Zm6-6V11a6 6 0 1 0-12 0v5l-2 2v1h18v-1l-2-2Zm-2 0H8v-5a4 4 0 0 1 8 0v5Z"/></svg>)
+export const BellOff = (p)=>(<svg viewBox="0 0 24 24" {...p}><path d="M18 16V11a6 6 0 0 0-9.77-4.8l1.46 1.46A4 4 0 0 1 16 11v5H9.41l-2 2H20v-1l-2-2Zm-6 6a2 2 0 0 0 1.73-1H10.27A2 2 0 0 0 12 22ZM4.41 4.41 3 5.82l3 3V16l-2 2v1h1.18l2-2H6v-7.59l3 3V11a6 6 0 0 1 .18-1.46l-4.77-4.77Z"/></svg>)
+export const Edit = (p)=>(<svg viewBox="0 0 24 24" {...p}><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25Zm2.92 2.83h-.75v-.75l9.06-9.06.75.75L5.92 20.08ZM20.71 7.04a1.003 1.003 0 0 0 0-1.42L18.37 3.29a1.003 1.003 0 0 0-1.42 0l-1.83 1.83 3.75 3.75 1.84-1.83Z"/></svg>)
+export const Check = (p)=>(<svg viewBox="0 0 24 24" {...p}><path d="M9 16.17 4.83 12 3.41 13.41 9 19l12-12-1.41-1.41z"/></svg>)
+export const Trash = (p)=>(<svg viewBox="0 0 24 24" {...p}><path d="M6 19a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V7H6v12ZM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4Z"/></svg>)
